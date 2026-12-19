@@ -1,0 +1,37 @@
+page :
+Page1?daty =06/07/2026
+nombre d'ordinateur fonctionnelle sur la date URL
+
+
+details des ordinateurs non fonctionnelle regrouper par type de probleme
+
+
+
+
+
+INSERT INTO marque (libelle) VALUES
+('DELL'),
+('HP'),
+('LENOVO'),
+('ACER');
+
+INSERT INTO modele (libelle, id_marque) VALUES
+('Optiplex', 1), 
+('Prodesk', 2),           
+('ThinkCenter', 3),       
+('ProBook', 2),
+('Latitude', 1),
+('ThinkCenter', 3),
+('Precision',1),
+('Veriton',4);
+
+
+INSERT INTO ordinateur (id_modele, ram, processeur, stockage) VALUES
+(1, 16, 'Intel Core i7', 512),
+(2, 8, 'Intel Core i7', 256),
+(3, 8, 'Intel Core i5', 512),
+(4, 16, 'Intel Core i9', 512);
+(5, 16, 'Intel Core i5', 512);
+(6, 16, 'Intel Core i7', 256);
+(7, 8, 'Intel Core i9', 256);
+(8, 8, 'Intel Core i7', 256);
