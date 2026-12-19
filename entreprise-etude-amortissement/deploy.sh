@@ -1,6 +1,6 @@
 #!/bin/bash
 
-APP_NAME="ordinateur"
+APP_NAME="immobilisation"
 
 SRC_DIR="src/main"
 WEB_DIR="src/main/webapp"

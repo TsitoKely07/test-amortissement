@@ -1,7 +1,7 @@
 package main.model;
 
 public class Amortissement {
-    private int id;
+    private long id;
     private double valeur_residuelle;
     private int annee;
     private double amortissement;
@@ -10,7 +10,7 @@ public class Amortissement {
 
 
 
-    public Amortissement(int id, double valeur_residuelle, int annee, double amortissement, double amortissement_cumule, double valeur_comptable) {
+    public Amortissement(long id, double valeur_residuelle, int annee, double amortissement, double amortissement_cumule, double valeur_comptable) {
         this.id = id;
         this.valeur_residuelle = valeur_residuelle;
         this.annee = annee;
@@ -20,11 +20,11 @@ public class Amortissement {
     }
 
 
-    public int getId() {
+    public long getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(long id) {
         this.id = id;
     }
 
@@ -68,5 +68,5 @@ public class Amortissement {
         this.valeur_comptable = valeur_comptable;
     }
 
-    
+
 }

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="lib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/entreprise-etude-amortissement/lib/servlet-api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/entreprise-etude-amortissement/lib/postgresql-42.7.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/entreprise-etude-amortissement/lib/gson-2.11.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
