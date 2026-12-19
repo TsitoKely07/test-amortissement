@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class Database {
 
-    private static final String URL  = "jdbc:postgresql://localhost:5432/";
+    private static final String URL  = "jdbc:postgresql://localhost:5432/amortissement";
     private static final String USER = "postgres";
     private static final String PASS = "tsito";
 
